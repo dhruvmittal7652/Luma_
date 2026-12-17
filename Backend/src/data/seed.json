@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "user_devansh",
+      "name": "Devansh Garg",
+      "email": "devanshgarg112@gmail.com",
+      "password": "devansh",
+      "role": "student",
+      "createdAt": "2025-09-01T10:00:00.000Z"
+    },
+    {
+      "id": "user_admin",
+      "name": "Luma Admin",
+      "email": "admin@luma.local",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2025-09-01T10:00:00.000Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Designing with Data",
+      "instructor": "Maya Chen",
+      "category": "Product design",
+      "description": "Turn complex information into clear, memorable stories.",
+      "price": 29,
+      "isPaid": true,
+      "videoId": "M7lc1UVf-VE",
+      "lessons": ["Finding the story in the noise", "Choosing the right chart", "Designing for attention", "Final data story"]
+    },
+    {
+      "id": 2,
+      "title": "Creative Coding Lab",
+      "instructor": "Jon Bell",
+      "category": "Development",
+      "description": "Make expressive, interactive experiments with code.",
+      "price": 35,
+      "isPaid": true,
+      "videoId": "M7lc1UVf-VE",
+      "lessons": ["Generative basics", "Motion systems", "Interaction patterns", "Showcase project"]
+    },
+    {
+      "id": 3,
+      "title": "The Art of Storytelling",
+      "instructor": "Elena Rossi",
+      "category": "Communication",
+      "description": "Build narratives that make ideas travel further.",
+      "price": 0,
+      "isPaid": false,
+      "videoId": "M7lc1UVf-VE",
+      "lessons": ["The hook", "Character and tension", "Structure", "Share your story"]
+    },
+    {
+      "id": 4,
+      "title": "Strategy for Makers",
+      "instructor": "Owen Wright",
+      "category": "Business",
+      "description": "Move from a good idea to a focused, testable plan.",
+      "price": 19,
+      "isPaid": true,
+      "videoId": "M7lc1UVf-VE",
+      "lessons": ["Define the problem", "Find your audience", "Build the canvas", "Pitch with clarity"]
+    }
+  ],
+  "purchases": [],
+  "attendance": []
+}
